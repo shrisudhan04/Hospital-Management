@@ -1,2 +1,23 @@
 @import "tailwindcss";
-@import 'bootstrap-icons/font/bootstrap-icons.css';;
+@import 'bootstrap-icons/font/bootstrap-icons.css';
+
+@font-face {
+    font-family: swiggy-semi;
+    src: url(assets/Font/Swiggy-SemiBold.woff2);
+}
+
+@font-face {
+    font-family: swiggy-med;
+    src: url(assets/Font/Swiggy-Medium.woff2);
+}
+
+@font-face {
+    font-family: swiggy-bold;
+    src: url(assets/Font/Swiggy-Bold.woff2);
+}
+
+@theme{
+    --font-swiggy-semi:swiggy-semi;
+    --font-swiggy-med:swiggy-med;
+    --font-swiggy-bold:swiggy-bold;
+}
